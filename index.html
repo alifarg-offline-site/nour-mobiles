@@ -31,12 +31,21 @@ a{text-decoration:none;color:inherit}
 .btn-gold:hover{background:var(--gold-d);transform:translateY(-2px)}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.25)}
 .btn-ghost:hover{background:rgba(255,255,255,.16)}
+.is-off{cursor:not-allowed;opacity:.92}
+.btn-off{background:#dfe5ec;color:#4a5b6c;box-shadow:none}
+.fab.is-off{background:#e6ebf1;color:#5c6b7a;box-shadow:0 10px 22px rgba(11,27,43,.18)}
+.sample{display:inline-block;font-size:10.5px;font-weight:700;color:#8b6a17;background:#fff6e2;border:1px solid #f0dca8;border-radius:6px;padding:1px 6px;margin-inline-start:5px;vertical-align:middle}
+.price:after{content:"سعر عينة — مش سعر حقيقي";display:block;font-size:10px;font-weight:700;color:#8b6a17;background:#fff6e2;border-radius:6px;padding:1px 6px;margin-top:4px;width:fit-content}
+.serv .from:after{content:" · عينة";font-size:10px;color:#8b6a17}
 /* top strip */
+.demo-bar{background:#f5b942;color:#3a2703;font-weight:900;font-size:13px;white-space:nowrap;overflow:hidden;text-align:center;padding:10px 14px;letter-spacing:.2px;border-bottom:1px solid #d9a52f}
+.demo-bar b{background:#3a2703;color:#ffd479;border-radius:6px;padding:1px 7px;font-size:12px;margin-inline-start:6px}
 .strip{background:var(--navy);color:#cdd9e5;font-size:13px}
 .strip .wrap{display:flex;justify-content:center;gap:18px;padding:8px 18px;flex-wrap:wrap}
 .strip b{color:var(--gold)}
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-wrap{position:sticky;top:0;z-index:70}
+header{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;color:var(--navy)}
 .logo .mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,var(--navy),#1d3d5c);display:grid;place-items:center;color:var(--gold);font-size:20px;box-shadow:0 6px 16px rgba(11,27,43,.22)}
@@ -180,9 +189,11 @@ footer a{color:var(--gold)}
 <div class="strip"><div class="wrap">
   <span>توصيل مجاني داخل سمنود</span>
   <span>ضمان سنة على كل جهاز</span>
-  <span>واتساب: <b>0100 000 0000</b></span>
+  <span>نموذج توضيحي للعرض فقط</span>
 </div></div>
 
+<div class="topbar-wrap">
+<div class="demo-bar">نموذج تجريبي — البيانات وهمية <b>DEMO</b></div>
 <header>
   <div class="wrap">
     <a href="#top" class="logo"><span class="mark">ن</span><span>موبايلات النور<small>سمنود – الغربية</small></span></a>
@@ -192,9 +203,10 @@ footer a{color:var(--gold)}
       <a href="#services">الصيانة</a>
       <a href="#visit">المحل</a>
     </nav>
-    <a class="btn btn-wa head-cta" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84" target="_blank" rel="noopener">اطلب على واتساب</a>
+    <span class="btn btn-off head-cta is-off" role="button" aria-disabled="true">اطلب على واتساب · نموذج</span>
   </div>
 </header>
+</div>
 
 <div id="top"></div>
 <section class="hero">
@@ -204,7 +216,7 @@ footer a{color:var(--gold)}
       <h1>موبايل أصلي بضمان سنة، <span>وتقسيط على راحتك</span></h1>
       <p>أحدث الأجهزة من سامسونج وشاومي وأوبو وإنفينكس، بأسعار المحل مش أسعار المول. اختار جهازك وابعتهولنا على واتساب، نجهزه لك ونستناك.</p>
       <div class="hero-cta">
-        <a class="btn btn-gold" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9" target="_blank" rel="noopener">اعرف الأسعار على واتساب</a>
+        <span class="btn btn-gold is-off" role="button" aria-disabled="true">اعرف الأسعار على واتساب · نموذج</span>
         <a class="btn btn-ghost" href="#products">شوف الأجهزة</a>
       </div>
       <div class="stats">
@@ -257,7 +269,7 @@ footer a{color:var(--gold)}
           <h3>سامسونج جالاكسي A15</h3>
           <div class="specs"><span>128 جيجا</span><span>4 رام</span><span>شاشة 6.5"</span></div>
           <div class="price">7,200 ج<s>7,900 ج</s></div>
-          <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC%20A15" target="_blank" rel="noopener">اطلب الجهاز</a>
+          <span class="btn btn-off is-off" role="button" aria-disabled="true">اطلب الجهاز · نموذج</span>
         </div>
       </article>
 
@@ -269,7 +281,7 @@ footer a{color:var(--gold)}
           <h3>شاومي ريدمي 13C</h3>
           <div class="specs"><span>128 جيجا</span><span>6 رام</span><span>بطارية 5000</span></div>
           <div class="price">5,900 ج<s>6,400 ج</s></div>
-          <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B1%D9%8A%D8%AF%D9%85%D9%8A%2013C" target="_blank" rel="noopener">اطلب الجهاز</a>
+          <span class="btn btn-off is-off" role="button" aria-disabled="true">اطلب الجهاز · نموذج</span>
         </div>
       </article>
 
@@ -281,7 +293,7 @@ footer a{color:var(--gold)}
           <h3>أوبو A18</h3>
           <div class="specs"><span>128 جيجا</span><span>4 رام</span><span>شاشة كبيرة</span></div>
           <div class="price">6,300 ج</div>
-          <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A3%D9%88%D8%A8%D9%88%20A18" target="_blank" rel="noopener">اطلب الجهاز</a>
+          <span class="btn btn-off is-off" role="button" aria-disabled="true">اطلب الجهاز · نموذج</span>
         </div>
       </article>
 
@@ -293,7 +305,7 @@ footer a{color:var(--gold)}
           <h3>إنفينكس Hot 40i</h3>
           <div class="specs"><span>256 جيجا</span><span>8 رام</span><span>كاميرا 50</span></div>
           <div class="price">6,950 ج</div>
-          <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%A5%D9%86%D9%81%D9%8A%D9%86%D9%83%D8%B3%20Hot%2040i" target="_blank" rel="noopener">اطلب الجهاز</a>
+          <span class="btn btn-off is-off" role="button" aria-disabled="true">اطلب الجهاز · نموذج</span>
         </div>
       </article>
 
@@ -305,7 +317,7 @@ footer a{color:var(--gold)}
           <h3>ريلمي C61</h3>
           <div class="specs"><span>128 جيجا</span><span>6 رام</span><span>بطارية 5000</span></div>
           <div class="price">5,450 ج</div>
-          <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B1%D9%8A%D9%84%D9%85%D9%8A%20C61" target="_blank" rel="noopener">اطلب الجهاز</a>
+          <span class="btn btn-off is-off" role="button" aria-disabled="true">اطلب الجهاز · نموذج</span>
         </div>
       </article>
 
@@ -317,7 +329,7 @@ footer a{color:var(--gold)}
           <h3>تكنو سبارك 20</h3>
           <div class="specs"><span>128 جيجا</span><span>8 رام</span><span>شاشة 6.6"</span></div>
           <div class="price">6,100 ج</div>
-          <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AA%D9%83%D9%86%D9%88%20%D8%B3%D8%A8%D8%A7%D8%B1%D9%83%2020" target="_blank" rel="noopener">اطلب الجهاز</a>
+          <span class="btn btn-off is-off" role="button" aria-disabled="true">اطلب الجهاز · نموذج</span>
         </div>
       </article>
 
@@ -338,7 +350,7 @@ footer a{color:var(--gold)}
       <div class="serv"><div class="ic"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.7-3.7a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9l-3.7 3.7z"/></svg></div><h3>صيانة بوردة</h3><p>أعطال الشحن والباور</p><span class="from">من 300 ج</span></div>
     </div>
     <div style="text-align:center;margin-top:26px">
-      <a class="btn btn-gold" href="https://wa.me/201000000000?text=%D8%B9%D9%86%D8%AF%D9%8A%20%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B5%D9%84%D8%AD%D9%87" target="_blank" rel="noopener">ابعت صورة العطل على واتساب</a>
+      <span class="btn btn-gold is-off" role="button" aria-disabled="true">ابعت صورة العطل على واتساب · نموذج</span>
     </div>
   </div>
 </section>
@@ -363,7 +375,7 @@ footer a{color:var(--gold)}
     </div>
     <div class="two">
       <div class="panel">
-        <h3><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg> مواعيد العمل</h3>
+        <h3><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg> مواعيد العمل <span class="sample">عينة</span></h3>
         <ul class="hours">
           <li><span>السبت – الخميس</span><b>10 ص – 10 م</b></li>
           <li><span>الجمعة</span><b>2 م – 10 م</b></li>
@@ -371,15 +383,15 @@ footer a{color:var(--gold)}
         </ul>
         <p style="font-size:12.5px;color:var(--muted);margin-top:12px">في رمضان والأعياد المواعيد بتتغير، تابعنا على واتساب.</p>
         <div class="callrow">
-          <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84" target="_blank" rel="noopener">واتساب المحل</a>
-          <a class="btn btn-alt" href="tel:+201000000000">اتصل بينا</a>
+          <span class="btn btn-off is-off" role="button" aria-disabled="true">واتساب المحل · نموذج</span>
+          <span class="btn btn-alt is-off" role="button" aria-disabled="true">اتصل بينا · نموذج</span>
         </div>
       </div>
       <div class="panel">
         <h3><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6.5-8 12-8 12S4 16.5 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg> العنوان</h3>
-        <p class="addr">شارع الجمهورية، أمام مسجد النور<br>سمنود – محافظة الغربية</p>
+        <p class="addr">شارع الجمهورية، أمام مسجد النور<br>سمنود – محافظة الغربية <span class="sample">عنوان عينة</span></p>
         <div class="map"><iframe src="https://maps.google.com/maps?q=%D8%B3%D9%85%D9%86%D9%88%D8%AF%D8%8C%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9&z=14&hl=ar&output=embed" loading="lazy" title="خريطة موقع المحل" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-        <a class="btn btn-ghost" style="background:var(--navy);color:#fff;margin-top:14px;width:100%" href="https://maps.google.com/?q=%D8%B3%D9%85%D9%86%D9%88%D8%AF%2C%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9" target="_blank" rel="noopener">افتح الموقع على الخريطة</a>
+        <span class="btn is-off" style="background:#e6ebf1;color:#5c6b7a;margin-top:14px;width:100%" role="button" aria-disabled="true">افتح الموقع على الخريطة · نموذج</span>
       </div>
     </div>
   </div>
@@ -388,8 +400,9 @@ footer a{color:var(--gold)}
 <section>
   <div class="wrap">
     <div class="sec-head">
-      <span class="kicker">كلام العملاء</span>
+      <span class="kicker">آراء عينة</span>
       <h2>الناس بتقول إيه عننا</h2>
+      <p>الأسماء والتقييمات عينة توضيحية، مش آراء عملاء حقيقيين.</p>
     </div>
     <div class="revs">
       <div class="rev">
@@ -417,8 +430,8 @@ footer a{color:var(--gold)}
       <h2>محتاج موبايل ولا صيانة؟</h2>
       <p>ابعتلنا على واتساب وقولنا عايز إيه، ونرد عليك بالمتاح والسعر على طول.</p>
       <div class="btns">
-        <a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84" target="_blank" rel="noopener">واتساب المحل</a>
-        <a class="btn btn-ghost" href="tel:+201000000000">اتصل بينا</a>
+        <span class="btn btn-off is-off" role="button" aria-disabled="true">واتساب المحل · نموذج</span>
+        <span class="btn btn-ghost is-off" role="button" aria-disabled="true">اتصل بينا · نموذج</span>
       </div>
     </div>
   </div>
@@ -427,16 +440,16 @@ footer a{color:var(--gold)}
 <footer>
   <div class="wrap">
     <div class="logo"><span class="mark">ن</span><span>موبايلات النور</span></div>
-    <div>سمنود – محافظة الغربية · واتساب: 0100 000 0000</div>
+    <div>سمنود – محافظة الغربية</div>
     <div style="margin-top:8px"><a href="#top">ارجع لفوق ↑</a></div>
-    <p class="note">هذا الموقع نموذج توضيحي لعرض خدمة تصميم المواقع. أسماء المنتجات والأسعار والبيانات المعروضة للتوضيح فقط.</p>
+    <p class="note">هذا الموقع نموذج توضيحي لعرض خدمة تصميم المواقع: الاسم والعنوان والأسعار والتقييمات ومواعيد العمل كلها وهمية، وكل أزرار الطلب والاتصال معطلة. مفيش رقم واتساب حقيقي على الصفحة.</p>
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84" target="_blank" rel="noopener">
+<span class="fab is-off" role="button" aria-disabled="true">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-5.6-4.9c-.4-.7-.6-1.4-.5-2 0-.5.4-1.3.9-1.6.2-.1.5-.2.7-.2h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6.4.7 1 1.4 1.6 1.9.5.4 1 .6 1.3.7.2.1.4.1.6-.1l.6-.7c.2-.2.3-.2.6-.1l1.6.8c.2.1.3.2.3.4 0 .1 0 .5-.1.7Z"/></svg>
-  اطلب على واتساب
-</a>
+  اطلب على واتساب · نموذج
+</span>
 
 <script>
 document.addEventListener('DOMContentLoaded',function(){
